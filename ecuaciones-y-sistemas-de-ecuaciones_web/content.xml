@@ -1,0 +1,1438 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202606021301211RW6VW</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260602130121ZPJWTA</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Ecuaciones y Sistemas de Ecuaciones</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Matemáticas B, 4º de la ESO</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>José Manuel López</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1780398053182</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpwj15w7-txzs6ncv1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y descripción del proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15w9-ulzuwxamh</odePageId>
+  <odeParentPageId>page-mpwj15w7-txzs6ncv1</odeParentPageId>
+  <pageName>Descripción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpwj15w9-ulzuwxamh</odePageId>
+      <odeBlockId>block-1780392890887-al4qrj9t6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpwj15w9-ulzuwxamh</odePageId>
+          <odeBlockId>block-1780392890887-al4qrj9t6</odeBlockId>
+          <odeIdeviceId>idevice-1780392890885-kdxzg7qp4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Contexto</strong></p>
+<p>La presente unidad didáctica (UD) se dirigide a un grupo de 25 estudiantes de “Matemáticas B” de 4º de la ESO. Su nivel de implicación es aceptable, si bien, se observa una desmotivación generalizada por no comprender la utilidad práctica de los saberes básicos matemáticos en la vida real.</p>
+<p><strong>Centro de interés</strong></p>
+<p>La principal fuente de ocio e interés se relaciona con el uso de dispositivos electrónicos (móvil, consola, TV…), siendo una importante motivación profesional la difusión de contenido por internet. Se considera una oportunidad para trabajar competencias y objetivos desde el fin práctico y plantear una reflexión crítica. </p>
+<p><strong>Justificación de la unidad</strong></p>
+<p>Trabajar las ecuaciones y sistemas de ecuaciones permite desarrollar las competencias específicas (como modelizar y resolver problemas con distintas estrategias, comprobar conjeturas o crear algoritmos) y clave asociadas, fin último del sistema educativo (Perfil de salida). También, se conecta con otros saberes y permite resolver problemas reales (selección de tarifas de ciertos suministros…), pretendiéndose movilizar este conocimiento cuando se requiera. Además, parte del centro de interés para mejorar el contexto y perseguir los objetivos de la etapa.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780392890885-kdxzg7qp4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Contexto</strong></p>\n<p>La presente unidad didáctica (UD) se dirigide a un grupo de 25 estudiantes de “Matemáticas B” de 4º de la ESO. Su nivel de implicación es aceptable, si bien, se observa una desmotivación generalizada por no comprender la utilidad práctica de los saberes básicos matemáticos en la vida real.</p>\n<p><strong>Centro de interés</strong></p>\n<p>La principal fuente de ocio e interés se relaciona con el uso de dispositivos electrónicos (móvil, consola, TV…), siendo una importante motivación profesional la difusión de contenido por internet. Se considera una oportunidad para trabajar competencias y objetivos desde el fin práctico y plantear una reflexión crítica. </p>\n<p><strong>Justificación de la unidad</strong></p>\n<p>Trabajar las ecuaciones y sistemas de ecuaciones permite desarrollar las competencias específicas (como modelizar y resolver problemas con distintas estrategias, comprobar conjeturas o crear algoritmos) y clave asociadas, fin último del sistema educativo (Perfil de salida). También, se conecta con otros saberes y permite resolver problemas reales (selección de tarifas de ciertos suministros…), pretendiéndose movilizar este conocimiento cuando se requiera. Además, parte del centro de interés para mejorar el contexto y perseguir los objetivos de la etapa.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15wc-zyltke4p0</odePageId>
+  <odeParentPageId>page-mpwj15w7-txzs6ncv1</odeParentPageId>
+  <pageName>Metodología y principios metodológicos</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodología y principios metodológicos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodología y principios metodológicos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpwj15wc-zyltke4p0</odePageId>
+      <odeBlockId>block-1780392930495-r5rj1uurb</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpwj15wc-zyltke4p0</odePageId>
+          <odeBlockId>block-1780392930495-r5rj1uurb</odeBlockId>
+          <odeIdeviceId>idevice-1780392930492-ejugilamo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La metodología pretende estimular la motivación, perseverancia y autoestima, fundamentales en matemáticas. Por ello se abordan metodologías activas y contextualizadas, apoyándose en estructuras de aprendizaje cooperativo, por parejas y autónomo para atender los distintos niveles y ritmos de aprendizaje, implicar al alumnado en la enseñanza entre estudiantes e incrementar la retroalimentación. También se recurre a la lección magistral participativa, conectando los nuevos conocimientos con los previos (aprendizaje significativo). Además, se pretende involucrar a las familias, factor relevante en el rendimiento, y promover la interdisciplinariedad para lograr un aprendizaje integral. El diseño de las tareas favorece la autocorrección, fomentando la autonomía y la reflexión (aprendizaje significativo, principio general de etapa). </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780392930492-ejugilamo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La metodología pretende estimular la motivación, perseverancia y autoestima, fundamentales en matemáticas. Por ello se abordan metodologías activas y contextualizadas, apoyándose en estructuras de aprendizaje cooperativo, por parejas y autónomo para atender los distintos niveles y ritmos de aprendizaje, implicar al alumnado en la enseñanza entre estudiantes e incrementar la retroalimentación. También se recurre a la lección magistral participativa, conectando los nuevos conocimientos con los previos (aprendizaje significativo). Además, se pretende involucrar a las familias, factor relevante en el rendimiento, y promover la interdisciplinariedad para lograr un aprendizaje integral. El diseño de las tareas favorece la autocorrección, fomentando la autonomía y la reflexión (aprendizaje significativo, principio general de etapa). </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15wd-a5jowj6js</odePageId>
+  <odeParentPageId>page-mpwj15w7-txzs6ncv1</odeParentPageId>
+  <pageName>Secuenciación didáctica y actividades de enseñanza-aprendizaje</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Secuenciación didáctica y actividades de enseñanza-aprendizaje</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Secuenciación didáctica y actividades de enseñanza-aprendizaje</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpwj15wd-a5jowj6js</odePageId>
+      <odeBlockId>block-1780392978353-xy32dfm6i</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpwj15wd-a5jowj6js</odePageId>
+          <odeBlockId>block-1780392978353-xy32dfm6i</odeBlockId>
+          <odeIdeviceId>idevice-1780392978351-zbbzls901</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Las sesiones suelen comenzar conectando con el trabajo previo y concluir realizando una síntesis y anticipación del trabajo de la próxima sesión. Las tareas generalmente se trabajan primero de forma autónoma para favorecer la reflexión individual, después con tutoría entre iguales y seguidamente en grupos de 4. </p>
+<p>SESIÓN 1. Descripción de la UD y comunicación de expectativas, compartiendo los objetivos de aprendizaje e instrumentos de evaluación. Se exponen problemas conectados con la realidad para trabajar la motivación y se plantean preguntas grupales para evaluar el nivel de inicial y detectar carencias. Se trabaja el plan de lectura con el texto: Historia de las matemáticas en los últimos 10000 años, de I. Stewart. Capítulo 4: Ecuaciones cúbicas, planteando preguntas de comprensión literal, inferencial y crítica. </p>
+<p>SESIÓN 2. Recordatorio de las ecuaciones de primer y segundo grado (completas e incompletas): expresión, representación, intersección con ejes, fórmula para resolver las de 2º grado, estudio del número de soluciones según el discriminante y resolución simplificada de las incompletas. Se presenta la SA (véase la página 5) y se trabajan las cuestiones del punto 1, así como ejercicios y problemas en contextos reales. Algunos de ellos, distribuidos a lo largo de la UD, se relacionan con la cultura de Andalucía. </p>
+<p>SESIÓN 3. Explicación de las ecuaciones de orden superior a dos: se definen y se exponen los métodos de factorización (Ruffini y factor común). Explicación de las ecuaciones bicuadradas: se definen y se utiliza el método de cambio de variable a ecuaciones de segundo grado. Se trabajan ejercicios y problemas en contextos reales y el punto 2 de las cuestiones de la SA. </p>
+<p>SESIÓN 4. Explicación de las ecuaciones racionales: se definen, se detalla el método de resolución (m.c.m., eliminar denominadores…) y se comprueban las soluciones para descartar infiltradas. Explicación de las ecuaciones irracionales: se definen, se especifica el procedimiento: se aísla la raíz, se elevan al cuadrado ambos miembros, se resuelve y se comprueban las soluciones. Se trabajan ejercicios y problemas en contextos reales y el punto 3 de la SA. </p>
+<p>SESIÓN 5. Definición de las ecuaciones exponenciales (incógnita en el exponente) y logarítmicas (incógnita afectada por un logaritmo). Se recuerda la relación entre las exponenciales y los logaritmos, las propiedades de los logaritmos, que solo existen logaritmos de números positivos, que la base del logaritmo debe ser positiva y distinta de 1 y que en las logarítmicas también es necesario comprobar la solución. Se trabajan ejercicios y problemas en contextos reales y los puntos 3 y 4 de la SA. </p>
+<p>SESIÓN 6 y 7. Recordatorio de sistemas de ecuaciones lineales y métodos de resolución (sustitución, igualación y reducción), representación gráfica, discusión según el número de soluciones (SCD, SCI y SI) y su relación (rectas secantes, coincidentes o paralelas) y sistemas equivalentes. Se pide que, con ayuda familiar, localicen sus facturas eléctricas y estudien otras ofertas según el consumo, resolviendo sistemas de ecuaciones lineales. Se coordinará previamente con el profesorado de física (interdisciplinariedad) para recordar los conceptos (potencia, energía…). Se trabaja el punto 5 de la SA. </p>
+<p>SESIÓN 8. Resolución de sistemas de ecuaciones no lineales sencillos utilizando el método de sustitución. Se trabajan ejercicios y problemas relacionados con la vida real y el final del punto 5 de la SA. Se pide que inventen y entreguen en la siguiente sesión, individualmente, un problema resuelto de ecuaciones y otro de sistemas de ecuaciones relacionados con la vida real. Se compartirán en Google Classroom y uno de ellos será incluido en la prueba. </p>
+<p>SESIÓN 9. Repaso y resolución de dudas de la UD. Primeramente se hará un resumen, seguidamente resolverán las dudas por parejas, posteriormente en grupos de 4 y finalmente en gran grupo. </p>
+<p>SESIÓN 10. Resolución individual en el aula de informática de problemas de ecuaciones y sistemas de ecuaciones y el punto 6 de la SA con GeoGebra. Se tendrán en cuenta las consideraciones realizadas en la actividad 1: rutina de pensamiento. Por ejemplo, anticipando las posibles dificultades técnicas (ya coordinadas con el profesorado de Computación y Robótica), organizando el trabajo de forma más flexible, incorporando agrupamientos o tareas diferenciadas para adaptarse a los distintos ritmos y niveles de competencia digital.</p>
+<p>SESIÓN 11. Entrega de la SA y realización de la prueba objetiva escrita. </p>
+<p>SESIÓN 12. Entrega de resultados de la evaluación y retroalimentación como oportunidad para aprender del error. Actividad de síntesis de autoevaluación y reflexión individual por escrito sobre lo aprendido: dificultades, aprovechamiento, cambios en la percepción… (autonomía y metacognición para el alumnado e instrumento de evaluación de la práctica docente). Mediante los comentarios de la SA se planteará un debate sobre el uso de la tecnología (ventajas, riesgos, medidas para el autocontrol…). </p>
+<p><img src="{{context_path}}/content/resources/mceclip0.png" /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780392978351-zbbzls901","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Las sesiones suelen comenzar conectando con el trabajo previo y concluir realizando una síntesis y anticipación del trabajo de la próxima sesión. Las tareas generalmente se trabajan primero de forma autónoma para favorecer la reflexión individual, después con tutoría entre iguales y seguidamente en grupos de 4. </p>\n<p>SESIÓN 1. Descripción de la UD y comunicación de expectativas, compartiendo los objetivos de aprendizaje e instrumentos de evaluación. Se exponen problemas conectados con la realidad para trabajar la motivación y se plantean preguntas grupales para evaluar el nivel de inicial y detectar carencias. Se trabaja el plan de lectura con el texto: Historia de las matemáticas en los últimos 10000 años, de I. Stewart. Capítulo 4: Ecuaciones cúbicas, planteando preguntas de comprensión literal, inferencial y crítica. </p>\n<p>SESIÓN 2. Recordatorio de las ecuaciones de primer y segundo grado (completas e incompletas): expresión, representación, intersección con ejes, fórmula para resolver las de 2º grado, estudio del número de soluciones según el discriminante y resolución simplificada de las incompletas. Se presenta la SA (véase la página 5) y se trabajan las cuestiones del punto 1, así como ejercicios y problemas en contextos reales. Algunos de ellos, distribuidos a lo largo de la UD, se relacionan con la cultura de Andalucía. </p>\n<p>SESIÓN 3. Explicación de las ecuaciones de orden superior a dos: se definen y se exponen los métodos de factorización (Ruffini y factor común). Explicación de las ecuaciones bicuadradas: se definen y se utiliza el método de cambio de variable a ecuaciones de segundo grado. Se trabajan ejercicios y problemas en contextos reales y el punto 2 de las cuestiones de la SA. </p>\n<p>SESIÓN 4. Explicación de las ecuaciones racionales: se definen, se detalla el método de resolución (m.c.m., eliminar denominadores…) y se comprueban las soluciones para descartar infiltradas. Explicación de las ecuaciones irracionales: se definen, se especifica el procedimiento: se aísla la raíz, se elevan al cuadrado ambos miembros, se resuelve y se comprueban las soluciones. Se trabajan ejercicios y problemas en contextos reales y el punto 3 de la SA. </p>\n<p>SESIÓN 5. Definición de las ecuaciones exponenciales (incógnita en el exponente) y logarítmicas (incógnita afectada por un logaritmo). Se recuerda la relación entre las exponenciales y los logaritmos, las propiedades de los logaritmos, que solo existen logaritmos de números positivos, que la base del logaritmo debe ser positiva y distinta de 1 y que en las logarítmicas también es necesario comprobar la solución. Se trabajan ejercicios y problemas en contextos reales y los puntos 3 y 4 de la SA. </p>\n<p>SESIÓN 6 y 7. Recordatorio de sistemas de ecuaciones lineales y métodos de resolución (sustitución, igualación y reducción), representación gráfica, discusión según el número de soluciones (SCD, SCI y SI) y su relación (rectas secantes, coincidentes o paralelas) y sistemas equivalentes. Se pide que, con ayuda familiar, localicen sus facturas eléctricas y estudien otras ofertas según el consumo, resolviendo sistemas de ecuaciones lineales. Se coordinará previamente con el profesorado de física (interdisciplinariedad) para recordar los conceptos (potencia, energía…). Se trabaja el punto 5 de la SA. </p>\n<p>SESIÓN 8. Resolución de sistemas de ecuaciones no lineales sencillos utilizando el método de sustitución. Se trabajan ejercicios y problemas relacionados con la vida real y el final del punto 5 de la SA. Se pide que inventen y entreguen en la siguiente sesión, individualmente, un problema resuelto de ecuaciones y otro de sistemas de ecuaciones relacionados con la vida real. Se compartirán en Google Classroom y uno de ellos será incluido en la prueba. </p>\n<p>SESIÓN 9. Repaso y resolución de dudas de la UD. Primeramente se hará un resumen, seguidamente resolverán las dudas por parejas, posteriormente en grupos de 4 y finalmente en gran grupo. </p>\n<p>SESIÓN 10. Resolución individual en el aula de informática de problemas de ecuaciones y sistemas de ecuaciones y el punto 6 de la SA con GeoGebra. Se tendrán en cuenta las consideraciones realizadas en la actividad 1: rutina de pensamiento. Por ejemplo, anticipando las posibles dificultades técnicas (ya coordinadas con el profesorado de Computación y Robótica), organizando el trabajo de forma más flexible, incorporando agrupamientos o tareas diferenciadas para adaptarse a los distintos ritmos y niveles de competencia digital.</p>\n<p>SESIÓN 11. Entrega de la SA y realización de la prueba objetiva escrita. </p>\n<p>SESIÓN 12. Entrega de resultados de la evaluación y retroalimentación como oportunidad para aprender del error. Actividad de síntesis de autoevaluación y reflexión individual por escrito sobre lo aprendido: dificultades, aprovechamiento, cambios en la percepción… (autonomía y metacognición para el alumnado e instrumento de evaluación de la práctica docente). Mediante los comentarios de la SA se planteará un debate sobre el uso de la tecnología (ventajas, riesgos, medidas para el autocontrol…). </p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15we-cbi5olzkl</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y derechos digitales</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpwj15we-cbi5olzkl</odePageId>
+      <odeBlockId>block-1780393072682-83fcupxgg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpwj15we-cbi5olzkl</odePageId>
+          <odeBlockId>block-1780393072682-83fcupxgg</odeBlockId>
+          <odeIdeviceId>idevice-1780393072681-ipbh2k62h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>SEGURIDAD DIGITAL: PROTEGE TU IDENTIDAD EN INTERNET</strong></p>
+<p><em>Jose_Profe</em></p>
+<p> </p>
+<p>🔐 PROTEGE TUS DATOS PERSONALES</p>
+<p>No compartas contraseñas con nadie <br />Evita publicar datos personales (dirección, teléfono, centro educativo) <br />Usa contraseñas seguras (letras, números y símbolos) <br /> </p>
+<p>🌐 CUIDA TU IDENTIDAD DIGITAL</p>
+<p>Piensa antes de publicar <br />Lo que subes a internet puede quedarse para siempre <br />Respeta a los demás en redes (netiqueta) <br /> </p>
+<p>⚖️ DERECHOS DIGITALES</p>
+<p>Derecho a la privacidad <br />Derecho a la protección de datos <br />Derecho a no sufrir ciberacoso <br />Derecho al olvido (eliminar información personal) <br /> </p>
+<p>📚 USO RESPONSABLE DE CONTENIDOS</p>
+<p>No copies: cita siempre las fuentes <br />Usa imágenes con licencia libre (Creative Commons) <br />No compartas contenido sin permiso <br /> </p>
+<p>🚨 SEGURIDAD BÁSICA</p>
+<p>No abras enlaces sospechosos <br />Desconfía de desconocidos en internet <br />Si algo te incomoda, pide ayuda a un adulto o profesor <br /> </p>
+<p>No lo olvides: Tu huella digital habla de ti. Cuídala.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780393072681-ipbh2k62h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>SEGURIDAD DIGITAL: PROTEGE TU IDENTIDAD EN INTERNET</strong></p>\n<p><em>Jose_Profe</em></p>\n<p> </p>\n<p>🔐 PROTEGE TUS DATOS PERSONALES</p>\n<p>No compartas contraseñas con nadie <br />Evita publicar datos personales (dirección, teléfono, centro educativo) <br />Usa contraseñas seguras (letras, números y símbolos) <br /> </p>\n<p>🌐 CUIDA TU IDENTIDAD DIGITAL</p>\n<p>Piensa antes de publicar <br />Lo que subes a internet puede quedarse para siempre <br />Respeta a los demás en redes (netiqueta) <br /> </p>\n<p>⚖️ DERECHOS DIGITALES</p>\n<p>Derecho a la privacidad <br />Derecho a la protección de datos <br />Derecho a no sufrir ciberacoso <br />Derecho al olvido (eliminar información personal) <br /> </p>\n<p>📚 USO RESPONSABLE DE CONTENIDOS</p>\n<p>No copies: cita siempre las fuentes <br />Usa imágenes con licencia libre (Creative Commons) <br />No compartas contenido sin permiso <br /> </p>\n<p>🚨 SEGURIDAD BÁSICA</p>\n<p>No abras enlaces sospechosos <br />Desconfía de desconocidos en internet <br />Si algo te incomoda, pide ayuda a un adulto o profesor <br /> </p>\n<p>No lo olvides: Tu huella digital habla de ti. Cuídala.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15we-as23he8dm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción del producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpwj15we-as23he8dm</odePageId>
+      <odeBlockId>block-1780393239302-ddyrlpbev</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpwj15we-as23he8dm</odePageId>
+          <odeBlockId>block-1780393239302-ddyrlpbev</odeBlockId>
+          <odeIdeviceId>idevice-1780393239298-1wk5uin20</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El producto final de la Situación de Aprendizaje en Matemáticas B de 4º de ESO, se realizará con las herramientas digitales GeoGebra y Canva.</p>
+<p>El objetivo principal de utilizar GeoGebra es facilitar la comprensión y resolución de ecuaciones y sistemas de ecuaciones mediante la representación gráfica, permitiendo al alumnado visualizar de forma dinámica la relación entre las expresiones algebraicas y sus soluciones. La elección de GeoGebra se justifica por su alta versatilidad, ya que permite trabajar de forma integrada el álgebra, la representación gráfica y la manipulación dinámica de variables. Esto resulta especialmente útil en el estudio de ecuaciones y sistemas, donde la visualización de puntos de corte y soluciones mejora la comprensión. Canva se utilizará para elaborar el producto final, al tratarse de un software muy versátil, que permite integrar texto, capturas de GeoGebra, imágenes... con objeto de ir recogiendo el proceso seguido, las representaciones gráficas obtenidas y la interpretación de las soluciones.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780393239298-1wk5uin20","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El producto final de la Situación de Aprendizaje en Matemáticas B de 4º de ESO, se realizará con las herramientas digitales GeoGebra y Canva.</p>\n<p>El objetivo principal de utilizar GeoGebra es facilitar la comprensión y resolución de ecuaciones y sistemas de ecuaciones mediante la representación gráfica, permitiendo al alumnado visualizar de forma dinámica la relación entre las expresiones algebraicas y sus soluciones. La elección de GeoGebra se justifica por su alta versatilidad, ya que permite trabajar de forma integrada el álgebra, la representación gráfica y la manipulación dinámica de variables. Esto resulta especialmente útil en el estudio de ecuaciones y sistemas, donde la visualización de puntos de corte y soluciones mejora la comprensión. Canva se utilizará para elaborar el producto final, al tratarse de un software muy versátil, que permite integrar texto, capturas de GeoGebra, imágenes... con objeto de ir recogiendo el proceso seguido, las representaciones gráficas obtenidas y la interpretación de las soluciones.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15we-fr1qd0s7d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas de curación de contenidos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15wf-y1uxwu14y</odePageId>
+  <odeParentPageId>page-mpwj15we-fr1qd0s7d</odeParentPageId>
+  <pageName>Alumnado</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpwj15wf-y1uxwu14y</odePageId>
+      <odeBlockId>block-1780393850421-1hyh1ydug</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpwj15wf-y1uxwu14y</odePageId>
+          <odeBlockId>block-1780393850421-1hyh1ydug</odeBlockId>
+          <odeIdeviceId>idevice-1780393850416-q9c13yu2p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/r9mglpv2ahjd79yc" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write"></iframe></p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780393850416-q9c13yu2p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/r9mglpv2ahjd79yc\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\"></iframe></p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15wf-s5ztbs1bb</odePageId>
+  <odeParentPageId>page-mpwj15we-fr1qd0s7d</odeParentPageId>
+  <pageName>Profesorado</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Profesorado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Profesorado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpwj15wf-s5ztbs1bb</odePageId>
+      <odeBlockId>block-1780394819295-j24unn0j8</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpwj15wf-s5ztbs1bb</odePageId>
+          <odeBlockId>block-1780394819295-j24unn0j8</odeBlockId>
+          <odeIdeviceId>idevice-1780394819292-ld1077zpu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.symbaloo.com/shared/AAAAA_KYqC8AA41_W3QmFw==" target="_blank" rel="noopener"> <img src="{{context_path}}/content/resources/Symbaloo.png" alt="Abrir Symbaloo" /> </a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780394819292-ld1077zpu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.symbaloo.com/shared/AAAAA_KYqC8AA41_W3QmFw==\" target=\"_blank\" rel=\"noopener\"> <img src=\"{{context_path}}/content/resources/Symbaloo.png\" alt=\"Abrir Symbaloo\" /> </a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15wg-yg1fofmvg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpwj15wg-yg1fofmvg</odePageId>
+      <odeBlockId>block-1780395666323-icqz8bq6f</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpwj15wg-yg1fofmvg</odePageId>
+          <odeBlockId>block-1780395666323-icqz8bq6f</odeBlockId>
+          <odeIdeviceId>idevice-1780395666321-gwtprgdce</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1780395666321-gwtprgdce" title="" href="{{context_path}}/content/resources/Tarea_Modulo7.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Tarea_Modulo7.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780395666321-gwtprgdce","img_0":{"img":"{{context_path}}/content/resources/Tarea_Modulo7.png","thumbnail":"{{context_path}}/content/resources/Tarea_Modulo7.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15wg-oz63ug1e2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación de las actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpwj15wg-oz63ug1e2</odePageId>
+      <odeBlockId>block-1780395747350-a4rnrdyz1</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpwj15wg-oz63ug1e2</odePageId>
+          <odeBlockId>block-1780395747350-a4rnrdyz1</odeBlockId>
+          <odeIdeviceId>idevice-1780395747348-uynifqmjx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mceclip2.png" /></p>
+<p><img src="{{context_path}}/content/resources/mceclip3.png" /></p>
+<p><img src="{{context_path}}/content/resources/mceclip4.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780395747348-uynifqmjx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mceclip2.png\" /></p>\n<p><img src=\"{{context_path}}/content/resources/mceclip3.png\" /></p>\n<p><img src=\"{{context_path}}/content/resources/mceclip4.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15wg-ajx1efkpw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpwj15wg-ajx1efkpw</odePageId>
+      <odeBlockId>block-1780397871666-lfu7qefvj</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpwj15wg-ajx1efkpw</odePageId>
+          <odeBlockId>block-1780397871666-lfu7qefvj</odeBlockId>
+          <odeIdeviceId>idevice-1780397871664-uecwid605</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación se incluye la rúbrica y la lista de cotejo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780397871664-uecwid605","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación se incluye la rúbrica y la lista de cotejo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15wg-il7ckrpb4</odePageId>
+  <odeParentPageId>page-mpwj15wg-ajx1efkpw</odeParentPageId>
+  <pageName>Rúbrica</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rúbrica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rúbrica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpwj15wg-il7ckrpb4</odePageId>
+      <odeBlockId>block-1780396004590-g2cl9lks6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpwj15wg-il7ckrpb4</odePageId>
+          <odeBlockId>block-1780396004590-g2cl9lks6</odeBlockId>
+          <odeIdeviceId>idevice-1780396004589-acvrpxrpu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><iframe width="100%" height="800" src="https://drive.google.com/file/d/1jd95orcqyDh5lOCS1z6x14ZuDXEHu85Q/preview" allowfullscreen="allowfullscreen"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780396004589-acvrpxrpu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><iframe width=\"100%\" height=\"800\" src=\"https://drive.google.com/file/d/1jd95orcqyDh5lOCS1z6x14ZuDXEHu85Q/preview\" allowfullscreen=\"allowfullscreen\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15wh-vqt5587el</odePageId>
+  <odeParentPageId>page-mpwj15wg-ajx1efkpw</odeParentPageId>
+  <pageName>Lista de cotejo</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Lista de cotejo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Lista de cotejo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpwj15wh-vqt5587el</odePageId>
+      <odeBlockId>block-1780396719052-ikhw32dy6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpwj15wh-vqt5587el</odePageId>
+          <odeBlockId>block-1780396719052-ikhw32dy6</odeBlockId>
+          <odeIdeviceId>idevice-1780396719050-6yhppbnqh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><iframe width="100%" height="800" src="https://drive.google.com/file/d/1ufDD8ThqPYeXajDb5UCTYNdoM1J6DNrc/preview" allowfullscreen="allowfullscreen"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780396719050-6yhppbnqh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><iframe width=\"100%\" height=\"800\" src=\"https://drive.google.com/file/d/1ufDD8ThqPYeXajDb5UCTYNdoM1J6DNrc/preview\" allowfullscreen=\"allowfullscreen\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpwj15wh-phirci6cs</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpwj15wh-phirci6cs</odePageId>
+      <odeBlockId>block-1780397015994-61zlai7aq</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpwj15wh-phirci6cs</odePageId>
+          <odeBlockId>block-1780397015994-61zlai7aq</odeBlockId>
+          <odeIdeviceId>idevice-1780397015993-89zwxcsfx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría:</strong> Jose_profe</p>
+<p><strong>Descripción:</strong> Unidad didáctica dedicada al aprendizaje de las ecuaciones y sistemas de ecuaciones. 4º de la ESO, Matemáticas B.</p>
+<p><strong>Licencia de uso:</strong> CC BY-NC-SA<br /><img src="{{context_path}}/content/resources/mceclip5.png" width="202" height="71" /></p>
+<p><a href="https://drive.google.com/uc?export=download&id=1kim5svO9HyvSSb_yGDEPBYXQJiCK0ygk" target="_blank" style="display: inline-block; padding: 10px 18px; background: #4CAF50; color: white; text-decoration: none; border-radius: 6px; font-weight: bold;" rel="noopener"> 📥 Descargar archivo editable (.elp) </a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780397015993-89zwxcsfx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría:</strong> Jose_profe</p>\n<p><strong>Descripción:</strong> Unidad didáctica dedicada al aprendizaje de las ecuaciones y sistemas de ecuaciones. 4º de la ESO, Matemáticas B.</p>\n<p><strong>Licencia de uso:</strong> CC BY-NC-SA<br /><img src=\"{{context_path}}/content/resources/mceclip5.png\" width=\"202\" height=\"71\" /></p>\n<p><a href=\"https://drive.google.com/uc?export=download&id=1kim5svO9HyvSSb_yGDEPBYXQJiCK0ygk\" target=\"_blank\" style=\"display: inline-block; padding: 10px 18px; background: #4CAF50; color: white; text-decoration: none; border-radius: 6px; font-weight: bold;\" rel=\"noopener\"> 📥 Descargar archivo editable (.elp) </a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
